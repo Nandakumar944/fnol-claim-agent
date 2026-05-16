@@ -1,0 +1,24 @@
+{
+  "extractedFields": {
+    "Policy Number": "PN-77881",
+    "Policyholder Name": "Ramesh Kumar",
+    "Effective Dates": "01/01/2026 to 31/12/2026",
+    "Date": "12/05/2026",
+    "Time": "02:15 PM",
+    "Location": "Coimbatore",
+    "Description": "Water leak damaged the flooring after heavy rain",
+    "Claimant": "Ramesh Kumar",
+    "Third Parties": "None",
+    "Asset Type": "Property",
+    "Asset ID": "PROP-8891",
+    "Estimated Damage": 18000,
+    "Claim Type": "property",
+    "Attachments": "Photos",
+    "Initial Estimate": 17500
+  },
+  "missingFields": [
+    "Contact Details"
+  ],
+  "recommendedRoute": "Manual review",
+  "reasoning": "Missing mandatory fields: Contact Details. One or more mandatory fields are missing."
+}

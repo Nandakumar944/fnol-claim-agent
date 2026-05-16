@@ -1,0 +1,23 @@
+{
+  "extractedFields": {
+    "Policy Number": "PN-99210",
+    "Policyholder Name": "Meena S",
+    "Effective Dates": "01/01/2026 to 31/12/2026",
+    "Date": "14/05/2026",
+    "Time": "09:05 AM",
+    "Location": "Madurai",
+    "Description": "Employee slipped on wet floor and sustained injury during office hours",
+    "Claimant": "Meena S",
+    "Third Parties": "Office maintenance team",
+    "Contact Details": "9999988888 | meena@example.com",
+    "Asset Type": "Person",
+    "Asset ID": "N/A",
+    "Estimated Damage": 42000,
+    "Claim Type": "injury",
+    "Attachments": "Medical report, Photos",
+    "Initial Estimate": 40000
+  },
+  "missingFields": [],
+  "recommendedRoute": "Specialist Queue",
+  "reasoning": "Claim type is injury, so specialist handling is required."
+}

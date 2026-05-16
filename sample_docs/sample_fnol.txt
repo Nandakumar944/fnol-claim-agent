@@ -1,0 +1,19 @@
+Policy Number: PN-20458
+Policyholder Name: K Nandakumar
+Effective Dates: 01/01/2026 to 31/12/2026
+
+Incident Date: 15/05/2026
+Incident Time: 10:30 AM
+Location: Chennai, Tamil Nadu
+Description: Vehicle accident at traffic signal. No fraud indicators noted.
+
+Claimant: John D.
+Third Parties: Other vehicle owner
+Contact Details: 9876543210 | john@example.com
+
+Asset Type: Car
+Asset ID: TN01AB1234
+Estimated Damage: 22000
+Claim Type: vehicle
+Attachments: Photos, FIR copy
+Initial Estimate: 20000
